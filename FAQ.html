@@ -1,0 +1,115 @@
+
+
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مجموعة السلطان</title>
+    <link rel="stylesheet" href="Style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<header>
+    <h1> الاسئلة الشائعة </h1>
+    <img src="image/image.png" alt="logo" height="100" width="100"> 
+  
+    <nav>       
+        <a href="HomePage.html">مجموعة السلطان</a>
+         <a href="ServicesPage.html">خدماتنا</a>
+         <a href="ProjectsPage.html"> مشاريعنا</a>
+         <a href="contactPage.html">تواصل معنا</a>
+         <a href="branchespage.html"> فروع كيمس</a>
+         <a href="Job.html"> وظائفنا</a> 
+            <a href="FAQ.html"> الاسئلة الشائعة</a>   
+
+     
+ </nav>
+</header>
+<main>
+    <div >
+        <h3 class="q">ما هي مشاريع شركة مجموعة السلطان؟</h3>
+        <div class="a">
+            <p>تضم شركة السلطان عددًا من المشاريع المتنوعة في مجالات متعددة، ومن أبرز هذه المشاريع:</p>
+            <ul style=" text-align: right;">
+                <li>مقهى كيمس</li>
+                <li>مطعم اندي بهارات</li>
+                <li>عقارات السلطان</li>
+                <li>بوفية مشتان</li>
+                <li>بوفية صوص</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div >
+        <h3 class="q">كيف أنضم لفريق مجموعة السلطان؟</h3>
+        <div class="a">
+            <p>
+                يمكنك الانضمام إلى الفريق الإبداعي الخاص بمجموعة السلطان
+                من خلال التواصل معنا عبر البريد الإلكتروني الخاص بالشركة،
+                أو التقديم مباشرة من خلال خانة "وظائفنا" على موقع الشركة.
+                كما يمكنك زيارة مقر الشركة وتقديم السيرة الذاتية الخاصة بك شخصيًا.
+            </p>
+        </div>
+    </div>
+    
+    <div >
+        <h3 class="q">ما هو مقر شركة مجموعة السلطان؟</h3>
+        <div class="a">
+            <p>
+                
+                يقع مقر شركة مجموعة السلطان في
+                 مدينة القنفذة بالحي الغربي
+                شارع طريق الملك فهد أمام الحديقة العامة أعلى بوفية مشتان
+            </p>
+        </div>
+    </div>
+
+
+
+
+
+</main>
+<footer>  
+<div class="logo">
+    <img src="image/g1.jpeg" alt="logo1">
+    <img src="image/g2.jpeg" alt="logo2">
+    <img src="image/mashtan.jpg" alt="logo3">
+    <img src="image/sause.jpg" alt="logo4">
+    <img src="image/andi.jpg" alt="logo5">
+</div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const questions = document.querySelectorAll(".q");
+        const answers = document.querySelectorAll(".a");
+
+        answers.forEach(answer => {
+            answer.style.display = "none";
+        });
+
+        questions.forEach((question, index) => {
+            question.style.cursor = "pointer";
+            question.addEventListener("click", () => {
+                const answer = answers[index];
+                if (answer.style.display === "none") {
+                    answer.style.display = "block";
+                } else {
+                    answer.style.display = "none";
+                }
+            });
+        });
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+body {
+    font-family: 'Tajawal', sans-serif;
+    margin: 5;
+    padding: 0;
+    background-color:#f5f1eb;
+    color: #333;
+    text-align: right;
+    direction: rtl; 
+    text-align: center;
+}
+
+main div {
+    display: inline-block; 
+    border: 3px solid orange; 
+    padding: 10px 15px; 
+    margin: 10px 0;  
+    border-radius: 10px; 
+    background-color: white; 
+    width: 70%; 
+}
+
+nav {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+header {
+    background-color:#333;
+    padding: 15px;;
+    text-align: right; 
+    position: relative;
+}
+
+header h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.contact-section {
+    padding: 20px;
+    text-align: center;
+}
+
+.contact-info p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.contact-info a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+ul {
+    list-style-position: inside; 
+    text-align: center; 
+}
+
+.branches-page ul {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.branches-page ul li {
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 15px;
+}
+
+h1 {
+    color: #D32F2F; 
+}
+
+h2 {
+    background-color:#D32F2F; 
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 5px 15px;
+    border-radius: 50px;
+    text-align: center;
+    display: inline-block;
+}
+
+.HomePage h3 {
+    background-color: #e74c3c;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 5px 15px;
+    border-radius: 50px;
+    text-align: center;
+    display: inline-block;
+}
+
+.logo {
+    background-color: #f4f4f4;
+    border-top:5px solid #d9534f ;
+    padding: 15px;
+    gap: 20px;
+}
+
+.logo img {
+    height: 50px;
+    max-width: 100px;
+}
+
+header img {
+    width: 100px;
+    height: 100px;
+    margin-right: 10;
+    text-align: center;
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+form {
+  background-color: #fff;
+  padding: 30px;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 10px;
+ 
+}
+
+h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+label {
+  font-size: 20px;
+  display: block;
+  margin-bottom: 10px;
+  margin-top: 20px;
+}
+
+input[type="text"],
+select,
+input[type="file"] {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  font-size: 20px;
+  background-color: #c0f192;
+  color: rgb(11, 1, 1);
+  border: none;
+  border-radius: 6px;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+
+
+
+
+
+  .menu-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #E67E22; 
+    color: #fff;
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Tajawal', sans-serif;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .menu-btn:hover {
+    background-color: #D35400; 
+  }
+
+
+
+
+

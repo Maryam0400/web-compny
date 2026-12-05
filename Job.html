@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مجموعة السلطان</title>
+    <link rel="stylesheet" href="Style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: "Tajawal", sans-serif;
+        }
+
+       
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>وظائفنا</h1>
+        <img src="image/image.png" alt="logo" height="100" width="100">
+        <nav>
+            <a href="HomePage.html">مجموعة السلطان</a>
+            <a href="ServicesPage.html">خدماتنا</a>
+            <a href="ProjectsPage.html">مشاريعنا</a>
+            <a href="contactPage.html">تواصل معنا</a>
+            <a href="branchespage.html">فروع كيمس</a>
+            <a href="Job.html">وظائفنا</a>
+              <a href="FAQ.html"> الاسئلة الشائعة</a>   
+        </nav>
+    </header>
+
+    <!-- التعديل هنا  -->
+    <form action="https://formsubmit.co/job@alsultan-g.com" method="POST" enctype="multipart/form-data">
+        <label for="name">الاسم:</label>
+        <input type="text" id="name" name="الاسم" required>
+
+        <label for="job">الوظيفة:</label>
+        <select id="job" name="الوظيفة" required>
+            <option value="">اختر وظيفة</option>
+            <option value="كاشير">كاشير</option>
+            <option value="باريستا">باريستا</option>
+            <option value="شيف">شيف</option>
+            <option value="مقدم طلبات">مقدم طلبات</option>
+            <option value="تسويق">تسويق</option>
+            <option value="موارد بشرية">موارد بشرية</option>
+        </select>
+
+        <label for="cv">ارفق السيرة الذاتية (PDF)</label>
+        <input type="file" id="cv" name="cv" accept=".pdf" required>
+
+        <button type="submit">إرسال</button>
+        <div id="Thankyou">شكراً لك، سنتواصل معك في حال وجود وظائف شاغرة</div>
+    </form>
+
+    <footer>
+        <div class="logo">
+            <img src="image/g1.jpeg" alt="logo1">
+            <img src="image/g2.jpeg" alt="logo2">
+            <img src="image/mashtan.jpg" alt="logo3">
+            <img src="image/sause.jpg" alt="logo4">
+            <img src="image/andi.jpg" alt="logo5">
+        </div>
+    </footer>
+
+</body>
+</html>
